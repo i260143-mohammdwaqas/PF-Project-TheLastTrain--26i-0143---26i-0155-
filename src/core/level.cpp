@@ -215,6 +215,11 @@ bool loadInitialState(const char *filename,
 
     while (getline(file, line))
     {
+        if (!line.empty() && line[line.length() - 1] == '\r')
+        {
+            line.erase(line.length() - 1);
+        }
+
         string temp;
 
         pos = line.find("START_ROOM: ");

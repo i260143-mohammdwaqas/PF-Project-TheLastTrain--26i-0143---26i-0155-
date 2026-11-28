@@ -37,8 +37,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
                       char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount,
                       bool objectives[NUM_OBJECTIVES]);
 
-bool handleUnlockCabinetCommand(const char* code, int currentFloor, int currentRoom,
-                                bool objectives[NUM_OBJECTIVES], int& score);
+bool handleUnlockCabinetCommand(const char* code, bool objectives[NUM_OBJECTIVES], int& score);
 
 bool checkEndConditions(int energy, int time, int &score, bool objectives[NUM_OBJECTIVES]);
 

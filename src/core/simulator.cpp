@@ -217,7 +217,7 @@ void runSimulation(int &playerFloor, int &playerRoom,
 
             // call the function to handle unlock cabinet command
 
-            handleUnlockCabinetCommand(&code[0], playerFloor, playerRoom, objectives, score);
+            handleUnlockCabinetCommand(&code[0], objectives, score);
 
             cout << "\nPress Enter to continue...";
             cin.ignore(1000, '\n');
@@ -737,8 +737,7 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
     return true;
 }
 
-bool handleUnlockCabinetCommand(const char *code, int currentFloor, int currentRoom,
-                                bool objectives[NUM_OBJECTIVES], int &score)
+bool handleUnlockCabinetCommand(const char *code, bool objectives[NUM_OBJECTIVES], int &score)
 {
 
     if (!verifyCabinetCode(code, objectives))
