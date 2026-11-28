@@ -959,9 +959,9 @@ void writeGameSummaryReport(const char *filename,
 
     if (!file)
     {
-        cout << "Report could not be written!" << endl;
+        cout << "\nReport could not be written!" << endl;
         return;
     }
 
-    cout << "Game Summary Report written to " << filename << endl;
+    cout << "\nGame Summary Report written to " << filename << endl;
 }

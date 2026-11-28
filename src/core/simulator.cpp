@@ -765,7 +765,7 @@ bool checkEndConditions(int energy, int time, int &score, bool objectives[NUM_OB
     // check wining cnditions
     if (objectives[OBJ_PASSENGER_RESCUED] && objectives[OBJ_CAT_SECURED] && objectives[OBJ_TRAIN_PREPARED])
     {
-        cout << "Game Won" << endl;
+        cout << "\nGame Won" << endl;
 
         if (!objectives[OBJ_MISSION_WON])
         {
@@ -782,7 +782,7 @@ bool checkEndConditions(int energy, int time, int &score, bool objectives[NUM_OB
     // check loosing conditions
     if (energy == 0 || time == 0)
     {
-        cout << "Game lost!" << endl;
+        cout << "\nGame lost!" << endl;
 
         objectives[OBJ_MISSION_FAILED] = true;
         return true;
