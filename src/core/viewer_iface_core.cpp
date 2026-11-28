@@ -59,7 +59,7 @@ void renderRoomDetails(int floorNum, int room,
                               }}
                        }
 
-void renderAsciiBuilding(int playerFloor, int playerRoom)
+void renderAsciiBuilding(int playerFloor, int playerRoom,)
 {
                         if(playerFloor<1 || playerFloor>NUM_FLOORS){
                                 cout << "Invalid floor!" <<endl;
@@ -74,14 +74,16 @@ void renderAsciiBuilding(int playerFloor, int playerRoom)
                             cout<<"Floor "<<f<<" ";
                             for(int r=1; r<= ROOMS_PER_FLOOR; r++){
                                 if(f==playerFloor && r==playerRoom){
-                                    cout<<"[ YOU ] ";
+                                    cout<<"[ YOU ]";
                                 }else{
-                                    cout<<"[F"<<f<<"-R"<<r<<"] ";
+                                    cout<<"[F"<<f<<"-R"<<r<<"]";
                                 }
+                                
 
                             }
                             cout<<endl;
                         }
+                        
 
 }
 
