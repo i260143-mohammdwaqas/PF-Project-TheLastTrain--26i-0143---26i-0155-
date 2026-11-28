@@ -2,13 +2,13 @@
 Player's Floor: 3
 Player's Room: 2
 
-Energy: 100
+Energy: 99
 Score: 0
-Time: 50
+Time: 49
 
 
-Inventory Count: 0
-Inventory: 
+Inventory Count: 1
+Inventory: * 
 
 Emergency Trips Left: 0
 
@@ -20,7 +20,7 @@ Cat Secured: 0
 Clue Digit 2: 0
 Clue Digit 4: 0
 Clue Digit 7: 0
-Fuse Collected: 0
+Fuse Collected: 1
 Fuse Installed: 0
 Lift 2 Active: 0
 Lift Pass: 0
@@ -70,8 +70,8 @@ Entity Count: 0
 Entities: 
 Floor: 3
 Room: 2
-Entity Count: 2
-Entities: 4 * 
+Entity Count: 1
+Entities: 4 
 Floor: 3
 Room: 3
 Entity Count: 1
