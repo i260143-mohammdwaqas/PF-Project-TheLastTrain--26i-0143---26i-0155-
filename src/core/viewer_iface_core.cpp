@@ -59,7 +59,7 @@ void renderRoomDetails(int floorNum, int room,
                               }}
                        }
 
-void renderAsciiBuilding(int playerFloor, int playerRoom,)
+void renderAsciiBuilding(int playerFloor, int playerRoom)
 {
                         if(playerFloor<1 || playerFloor>NUM_FLOORS){
                                 cout << "Invalid floor!" <<endl;
