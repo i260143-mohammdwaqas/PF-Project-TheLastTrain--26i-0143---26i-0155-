@@ -1,23 +1,23 @@
     THE LAST TRAIN - GAME SUMMARY
 
-Mission Result: Failure
-Final Score: 0
-Remaining Energy: 0
-Remaining Time: 0
+Mission Result: Victory
+Final Score: 480
+Remaining Energy: 19
+Remaining Time: 10
       Objectives
-Master Key: Not Completed
-Cabinet Unlocked: Not Completed
-Cat Carrier: Not Completed
-Cat Secured: Not Completed
-Clue Digit 2: Not Completed
-Clue Digit 4: Not Completed
-Clue Digit 7: Not Completed
+Master Key: Completed
+Cabinet Unlocked: Completed
+Cat Carrier: Completed
+Cat Secured: Completed
+Clue Digit 2: Completed
+Clue Digit 4: Completed
+Clue Digit 7: Completed
 Fuse Collected: Not Completed
 Fuse Installed: Not Completed
 Lift 2 Active: Not Completed
 Lift Pass: Not Completed
-Mission Failed: Completed
-Mission Won: Not Completed
-Passenger Rescued: Not Completed
-Train Key: Not Completed
-Train Prepared: Not Completed
+Mission Failed: Not Completed
+Mission Won: Completed
+Passenger Rescued: Completed
+Train Key: Completed
+Train Prepared: Completed
