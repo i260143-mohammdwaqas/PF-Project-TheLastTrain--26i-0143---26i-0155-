@@ -33,9 +33,9 @@ bool isVerticallyConnected(int fromF, int fromR, int toF, int toR,
 
     // lifts
 
-    // lift 1 connects floors 1, 2 and room 3, room 2
-    if (canUseLift1(fromF, toF) && fromR == toR &&
-        (fromR == 2 || fromR == 3))
+    // lift 1 connects floors 1 and 2, and either of rooms 2 and 3 on each floor
+    if (canUseLift1(fromF, toF) && 
+        (fromR == 2 || fromR == 3) && (toR == 2 || toR == 3))
     {
         outConnType = '1';
         return true;
